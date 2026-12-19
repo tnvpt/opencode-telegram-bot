@@ -1,0 +1,11 @@
+#!/bin/bash
+set -euo pipefail
+exec /usr/bin/env -i \
+  HOME=/home/tuan USER=tuan LOGNAME=tuan LANG=C.UTF-8 \
+  PATH=/home/tuan/.nvm/versions/node/v24.21.0/bin:/usr/local/bin:/usr/bin:/bin \
+  XDG_CONFIG_HOME=/home/tuan/.config/opencode-personal \
+  XDG_DATA_HOME=/home/tuan/.local/share/opencode-personal \
+  XDG_CACHE_HOME=/home/tuan/.cache/opencode-personal \
+  XDG_STATE_HOME=/home/tuan/.local/state/opencode-personal \
+  OPENCODE_TELEGRAM_HOME=/home/tuan/.config/opencode-personal/telegram-bot \
+  /home/tuan/.nvm/versions/node/v24.21.0/bin/opencode-telegram "$@"
