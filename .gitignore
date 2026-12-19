@@ -1,0 +1,10 @@
+# Default-deny: only reviewed deployment sources belong in this repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/opencode-personal
+!/telegram-personal
+!/setup-personal.py
+!/check-router.py
+!/verify-connections.py
